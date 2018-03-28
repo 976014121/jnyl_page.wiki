@@ -4,3 +4,4 @@
 1. [江南易林详解2012年龙年犯太岁化解方法](http://fantaisui.jiangnanyilin.com/p/491.html)
 1. [流年是什么意思？流年不利该怎么化解？](http://fantaisui.jiangnanyilin.com/p/649.html)
 1. [什么是太岁？什么叫犯太岁？](http://fantaisui.jiangnanyilin.com/p/681.html)
+1. [2018年生肖龙犯太岁，生肖鸡害太岁，这3年出生的人严重犯太岁，需格外注意！](http://fantaisui.jiangnanyilin.com/p/1099.html)
