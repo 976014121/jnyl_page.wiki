@@ -6,3 +6,4 @@
 1. [江南易林详解2012年龙年犯太岁化解方法](http://fantaisui.jiangnanyilin.com/p/491.html)
 1. [2017犯太岁该如何化解？](http://fantaisui.jiangnanyilin.com/p/77.html)
 1. [2018年生肖龙犯太岁，生肖鸡害太岁，这3年出生的人严重犯太岁，需格外注意！](http://fantaisui.jiangnanyilin.com/p/1099.html)
+1. [2018年生肖龙犯太岁，生肖鸡害太岁，这7个方法帮你化解犯太岁！](http://fantaisui.jiangnanyilin.com/p/1100.html)
