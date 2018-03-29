@@ -31,3 +31,8 @@
 1. [2018年2月不适合孕妇剖腹产的日子有哪些？](http://poufuchan.jiangnanyilin.com/p/1118.html)
 1. [2018年3月剖腹产的吉日有哪些？](http://poufuchan.jiangnanyilin.com/p/1120.html)
 1. [2018年3月哪些日子不适合剖腹产？](http://poufuchan.jiangnanyilin.com/p/1127.html)
+## 周易八字解读人生命运的奥秘
+1. [真诚的面对命运和探讨命运](http://www.jiangnanyilin.com/p/1124.html)
+1. [命运到底是由什么决定的?](http://www.jiangnanyilin.com/p/1125.html)
+1. [为什么有时候好人没好报?](http://www.jiangnanyilin.com/p/1128.html)
+1. [江南易林水桶理论话命运](http://www.jiangnanyilin.com/p/1130.html)
