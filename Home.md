@@ -47,10 +47,11 @@
 1. [为什么有时候好人没好报?](http://www.jiangnanyilin.com/p/1128.html)
 1. [江南易林水桶理论话命运](http://www.jiangnanyilin.com/p/1130.html)
 ## 感情婚姻
-### 案例
+### 案例分析
 1. [命运不济可奈何-一个离婚两次的八字](http://www.jiangnanyilin.com/p/804.html)
 1. [一个克妻严重的大龄剩男的婚姻分析](http://www.jiangnanyilin.com/p/971.html)
 1. [一个感情纠结为情所困的女八字](http://www.jiangnanyilin.com/p/974.html)
+1. [生辰八字合婚案例分析之为何恋爱总遭抢夺](http://www.jiangnanyilin.com/p/589.html)
 
 ### 八字理论
 1. [ 男人外遇的十九个理由详解](http://www.jiangnanyilin.com/p/968.html)
@@ -67,7 +68,6 @@
 1. [生辰八字合婚算命中日干作用关系点窍](http://www.jiangnanyilin.com/p/596.html)
 1. [生辰八字合婚中女命夫星太弱改运秘诀](http://www.jiangnanyilin.com/p/594.html)
 1. [江南易林教你在婚姻恋爱交友中如何防骗](http://www.jiangnanyilin.com/p/591.html)
-1. [生辰八字合婚案例分析之为何恋爱总遭抢夺](http://www.jiangnanyilin.com/p/589.html)
 1. [生辰八字合婚之吕才三元八字合婚法](http://www.jiangnanyilin.com/p/579.html)
 1. [生辰八字合婚算命之女命以柔为本以刚为刑](http://www.jiangnanyilin.com/p/575.html)
 1. [生辰八字财运婚姻之男人财多亦多女人](http://www.jiangnanyilin.com/p/572.html)
@@ -82,7 +82,6 @@
 1. [属相婚配：生肖属相合婚指南](http://www.jiangnanyilin.com/p/540.html)
 1. [批驳民间几种不靠谱的八字合婚法](http://www.jiangnanyilin.com/p/117.html)
 1. [剩女产生的命理原因和改善方法](http://www.jiangnanyilin.com/p/89.html)
-1. [婚嫁择日期指南-择日择吉琐谈](http://www.jiangnanyilin.com/p/859.html)
 1. [从生辰八字看夫妻男女间的缘份](http://www.jiangnanyilin.com/p/903.html)
 1. [女命日坐阳刃羊刃婚姻堪忧](http://www.jiangnanyilin.com/p/943.html)
 ## 事业财运
@@ -462,3 +461,4 @@
 
 ## 良辰吉日
 1. [不可不知的结婚良辰吉日和结婚习俗](http://www.jiangnanyilin.com/p/610.html)
+1. [婚嫁择日期指南-择日择吉琐谈](http://www.jiangnanyilin.com/p/859.html)
