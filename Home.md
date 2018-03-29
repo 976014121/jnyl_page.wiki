@@ -47,11 +47,13 @@
 1. [为什么有时候好人没好报?](http://www.jiangnanyilin.com/p/1128.html)
 1. [江南易林水桶理论话命运](http://www.jiangnanyilin.com/p/1130.html)
 ## 感情婚姻
+### 案例
 1. [命运不济可奈何-一个离婚两次的八字](http://www.jiangnanyilin.com/p/804.html)
-1. [结婚黄道吉日选择时的五忌四宜](http://www.jiangnanyilin.com/p/1083.html)
-1. [ 男人外遇的十九个理由详解](http://www.jiangnanyilin.com/p/968.html)
 1. [一个克妻严重的大龄剩男的婚姻分析](http://www.jiangnanyilin.com/p/971.html)
 1. [一个感情纠结为情所困的女八字](http://www.jiangnanyilin.com/p/974.html)
+
+### 八字理论
+1. [ 男人外遇的十九个理由详解](http://www.jiangnanyilin.com/p/968.html)
 1. [八字合婚能看出两人定会结婚吗?](http://www.jiangnanyilin.com/p/710.html)
 1. [什么叫桃花劫与桃花煞?](http://www.jiangnanyilin.com/p/672.html)
 1. [八字合婚能让两个离婚之人和好吗](http://www.jiangnanyilin.com/p/666.html)
@@ -59,7 +61,6 @@
 1. [生辰八字合婚之什么女人容易离婚](http://www.jiangnanyilin.com/p/619.html)
 1. [生辰八字合婚算命之离婚的元凶是闪婚与恍婚](http://www.jiangnanyilin.com/p/616.html)
 1. [生辰八字合婚算命揭秘婚姻不幸的五大原因](http://www.jiangnanyilin.com/p/613.html)
-1. [不可不知的结婚良辰吉日和结婚习俗](http://www.jiangnanyilin.com/p/610.html)
 1. [从生辰八字分析婆媳关系不合的原因](http://www.jiangnanyilin.com/p/604.html)
 1. [生辰八字合婚中桃花的涵义详解](http://www.jiangnanyilin.com/p/601.html)
 1. [生辰八字合婚之看什么男人容易外遇](http://www.jiangnanyilin.com/p/598.html)
@@ -186,7 +187,7 @@
 1. [清明节祭祖忌讳和不适症的化解](http://www.jiangnanyilin.com/p/136.html)
 
 ## 八字命理
-
+1. [结婚黄道吉日选择时的五忌四宜](http://www.jiangnanyilin.com/p/1083.html)
 1. [2018年3月适合结婚的良辰吉日一览表](http://www.jiangnanyilin.com/p/1126.html)
 
 1. [命运探秘：两种人容易暴富发横财，其中可能有你](http://www.jiangnanyilin.com/p/1123.html)
@@ -458,3 +459,5 @@
 1. [梦境自我解析-求之而不得的困境](http://www.jiangnanyilin.com/p/356.html)
 
 1. [周易解梦入门-我对梦的一些理解](http://www.jiangnanyilin.com/p/350.html)
+##良辰吉日
+1. [不可不知的结婚良辰吉日和结婚习俗](http://www.jiangnanyilin.com/p/610.html)
