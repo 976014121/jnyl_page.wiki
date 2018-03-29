@@ -61,7 +61,7 @@
 1. [女命日坐阳刃羊刃婚姻堪忧](http://www.jiangnanyilin.com/p/943.html)
 1. [生辰八字合婚算命之女命以柔为本以刚为刑](http://www.jiangnanyilin.com/p/575.html)
 1. [生辰八字财运婚姻之男人财多亦多女人](http://www.jiangnanyilin.com/p/572.html)
-
+1. [从生辰八字看夫妻男女间的缘份](http://www.jiangnanyilin.com/p/903.html)
 
 ### 八字合婚方法
 1. [八字合婚能看出两人定会结婚吗?](http://www.jiangnanyilin.com/p/710.html)
@@ -83,14 +83,13 @@
 1. [生辰八字合婚算命之离婚的元凶是闪婚与恍婚](http://www.jiangnanyilin.com/p/616.html)
 1. [剩女产生的命理原因和改善方法](http://www.jiangnanyilin.com/p/89.html)
 
-###改运
+### 改运
 1. [生辰八字合婚中女命夫星太弱改运秘诀](http://www.jiangnanyilin.com/p/594.html)
 1. [江南易林教你在婚姻恋爱交友中如何防骗](http://www.jiangnanyilin.com/p/591.html)
 1. [江南易林教你避免错爱婚姻](http://www.jiangnanyilin.com/p/564.html)
 1. [女性婚姻爱情防骗和自我保护指南](http://www.jiangnanyilin.com/p/554.html)
 1. [生辰八字合婚之从鼻子看男女八字合婚配对](http://www.jiangnanyilin.com/p/551.html)
 1. [生辰八字合婚之不利于女人婚姻的七种性格](http://www.jiangnanyilin.com/p/547.html)
-1. [从生辰八字看夫妻男女间的缘份](http://www.jiangnanyilin.com/p/903.html)
 
 ## 事业财运
 1. [从八字命理看人类谋财的五种模式](http://www.jiangnanyilin.com/p/814.html)
