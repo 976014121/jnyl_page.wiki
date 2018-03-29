@@ -101,11 +101,8 @@
 ## 养生健身
 
 1. [《甩手健身法》-经验交流与反馈](http://www.jiangnanyilin.com/p/470.html)
-
 1. [拍手健身治百病的养生方法](http://www.jiangnanyilin.com/p/434.html)
-
 1. [如何养生祛病-《因是子静坐法》](http://www.jiangnanyilin.com/p/410.html)
-
 1. [江南易林推荐简单有效的站桩养生法](http://www.jiangnanyilin.com/p/96.html)
 
 ## 佛学改运
