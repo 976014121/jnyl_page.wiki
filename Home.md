@@ -17,5 +17,14 @@
 1. [如何从八字来看是生男还是生女?](http://poufuchan.jiangnanyilin.com/p/701.html)
 1. [剖腹产能改变人得命运吗？](http://poufuchan.jiangnanyilin.com/p/734.html)
 1. [剖腹产择日能改变人的命运吗?](http://poufuchan.jiangnanyilin.com/p/734.html)
+1. [剖腹产择日需要注意哪些问题？](http://poufuchan.jiangnanyilin.com/p/953.html)
+1. [剖腹产择吉日的这6个常见问题，你需要知道！](http://poufuchan.jiangnanyilin.com/p/1098.html)
 ### 时间
 1. [2012年冬天三个月剖腹产生产注意事项](http://poufuchan.jiangnanyilin.com/p/962.html)
+1. [2017年12月剖腹产生宝宝，这些日子你应该避开！](http://poufuchan.jiangnanyilin.com/p/1097.html)
+1. [2013年适合生孩子的月份及注意事项有哪些？](http://poufuchan.jiangnanyilin.com/p/959.html)
+1. [2017年11月剖腹产生宝宝，这些日子你应该避开！](http://poufuchan.jiangnanyilin.com/p/1096.html)
+1. [2017年10月剖腹产应该避开的日子有哪些？](http://poufuchan.jiangnanyilin.com/p/1095.html)
+1. [2018年1月适合孕妇剖腹产的吉日有哪些？](http://poufuchan.jiangnanyilin.com/p/1105.html)
+1. [2018年1月不适合剖腹产的日子有哪些？](http://poufuchan.jiangnanyilin.com/p/1112.html)
+
