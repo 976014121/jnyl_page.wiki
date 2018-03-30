@@ -17,7 +17,6 @@
 1. [江南易林谈怎么从八字看生男孩或生女孩](http://poufuchan.jiangnanyilin.com/p/195.html)
 1. [剖腹产择吉日时，该如何选择最佳的剖腹产时间？](http://poufuchan.jiangnanyilin.com/p/498.html)
 1. [如何从八字来看是生男还是生女?](http://poufuchan.jiangnanyilin.com/p/701.html)
-1. [剖腹产能改变人得命运吗？](http://poufuchan.jiangnanyilin.com/p/734.html)
 1. [剖腹产择日能改变人的命运吗?](http://poufuchan.jiangnanyilin.com/p/734.html)
 1. [剖腹产择日需要注意哪些问题？](http://poufuchan.jiangnanyilin.com/p/953.html)
 1. [剖腹产择吉日的这6个常见问题，你需要知道！](http://poufuchan.jiangnanyilin.com/p/1098.html)
