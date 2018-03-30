@@ -32,7 +32,6 @@
 1. [2018年3月剖腹产的吉日有哪些？](http://poufuchan.jiangnanyilin.com/p/1120.html)
 1. [2018年3月哪些日子不适合剖腹产？](http://poufuchan.jiangnanyilin.com/p/1127.html)
 
-
 ## 起名改名
 ### 基础理论
 1. [给男孩取名字的六种思路](http://www.jiangnanyilin.com/p/535.html)
@@ -96,18 +95,27 @@
 1. [生辰八字合婚之不利于女人婚姻的七种性格](http://www.jiangnanyilin.com/p/547.html)
 
 ## 事业财运
+### 概念理论
 1. [从八字命理看人类谋财的五种模式](http://www.jiangnanyilin.com/p/814.html)
-1. [一个八字命例：命里无财运带来](http://www.jiangnanyilin.com/p/817.html)
 1. [八字命理财谈-财来财去忧人心](http://www.jiangnanyilin.com/p/865.html)
-1. [破财种种-一人之财破，全家之戚戚](http://www.jiangnanyilin.com/p/868.html)
 1. [周易八字算命-破财是否真能消灾？](http://www.jiangnanyilin.com/p/871.html)
+1. [从八字看职场和官场中的小人](http://www.jiangnanyilin.com/p/889.html)
+1. [贵人种类及招贵人之法](http://www.jiangnanyilin.com/p/940.html)
+1. [财运之财多身弱吉凶实例讲解](http://www.jiangnanyilin.com/p/933.html)
 1. [生辰八字算命看朋友对钱财的影响](http://www.jiangnanyilin.com/p/874.html)
 1. [八字命理看财官-形影不离的两搭档](http://www.jiangnanyilin.com/p/886.html)
-1. [从八字看职场和官场中的小人](http://www.jiangnanyilin.com/p/889.html)
-1. [八字算命减免破财的一个案例](http://www.jiangnanyilin.com/p/898.html)
-1. [财运之财多身弱吉凶实例讲解](http://www.jiangnanyilin.com/p/933.html)
-1. [贵人种类及招贵人之法](http://www.jiangnanyilin.com/p/940.html)
+
+### 案例分析
+
 1. [财运实例:财多身弱财来反招灾](http://www.jiangnanyilin.com/p/946.html)
+1. [一个八字命例：命里无财运带来](http://www.jiangnanyilin.com/p/817.html)
+1. [破财种种-一人之财破，全家之戚戚](http://www.jiangnanyilin.com/p/868.html)
+1. [八字算命减免破财的一个案例](http://www.jiangnanyilin.com/p/898.html)
+
+
+
+
+
 
 ## 养生健身
 
