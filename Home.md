@@ -3,10 +3,12 @@
 1. [流年是什么意思？流年不利该怎么化解？](http://fantaisui.jiangnanyilin.com/p/649.html)
 1. [什么是太岁？什么叫犯太岁？](http://fantaisui.jiangnanyilin.com/p/681.html)
 ### 犯太岁化解方法
+1. [2008年本命年趋吉避凶碎言](http://www.jiangnanyilin.com/p/401.html)
 1. [江南易林详解2012年龙年犯太岁化解方法](http://fantaisui.jiangnanyilin.com/p/491.html)
 1. [2017犯太岁该如何化解？](http://fantaisui.jiangnanyilin.com/p/77.html)
 1. [2018年生肖龙犯太岁，生肖鸡害太岁，这3年出生的人严重犯太岁，需格外注意！](http://fantaisui.jiangnanyilin.com/p/1099.html)
 1. [2018年生肖龙犯太岁，生肖鸡害太岁，这7个方法帮你化解犯太岁！](http://fantaisui.jiangnanyilin.com/p/1100.html)
+
 
 ## 剖腹产择日
 ### 概念
@@ -124,85 +126,54 @@
 1. [如何养生祛病-《因是子静坐法》](http://www.jiangnanyilin.com/p/410.html)
 1. [江南易林推荐简单有效的站桩养生法](http://www.jiangnanyilin.com/p/96.html)
 
-## 佛学改运
-
+## 清明节
 1. [又是一年清明时，甲乙日干须留意](http://www.jiangnanyilin.com/p/820.html)
-
-1. [命运到底是由什么决定的?](http://www.jiangnanyilin.com/p/731.html)
-
-1. [如何抓住改变命运的契机？](http://www.jiangnanyilin.com/p/725.html)
-
-1. [葬礼归来身体不适如何解决？](http://www.jiangnanyilin.com/p/722.html)
-
-1. [决定命运的最终力量是什么？](http://www.jiangnanyilin.com/p/716.html)
-
-1. [如何使用五行相生相克来改运？](http://www.jiangnanyilin.com/p/669.html)
-
-1. [自我暗示的力量](http://www.jiangnanyilin.com/p/507.html)
-
 1. [江南易林告诉你2013年清明节祭祖注意事项(含运势提醒)](http://www.jiangnanyilin.com/p/494.html)
-
-1. [八字算命改运-关于人生命运的水桶比喻](http://www.jiangnanyilin.com/p/485.html)
-
-1. [孩子吓着了怎么办](http://www.jiangnanyilin.com/p/483.html)
-
-1. [修心改运的有效方法-自我反省](http://www.jiangnanyilin.com/p/473.html)
-
-1. [女子流产堕胎的果报与化解方法](http://www.jiangnanyilin.com/p/467.html)
-
-1. [ 江南易林教你读懂黄道吉日择日](http://www.jiangnanyilin.com/p/464.html)
-
-1. [自求多福之法-君子好成人之美](http://www.jiangnanyilin.com/p/461.html)
-
-1. [日行一善的含义解释](http://www.jiangnanyilin.com/p/458.html)
-
 1. [闲话冬至:新年祈福从冬至开始](http://www.jiangnanyilin.com/p/455.html)
-
-1. [用主动应劫的方法来度厄解灾](http://www.jiangnanyilin.com/p/452.html)
-
-1. [命运中的自然选择现象](http://www.jiangnanyilin.com/p/448.html)
-
-1. [改运之道-惜福可以延寿](http://www.jiangnanyilin.com/p/437.html)
-
-1. [一个自我反省自我完善的绝好案例](http://www.jiangnanyilin.com/p/431.html)
-
-1. [易地而居的改运方法](http://www.jiangnanyilin.com/p/425.html)
-
-1. [运势不好如何转运：逆向止损法扭转衰运](http://www.jiangnanyilin.com/p/421.html)
-
-1. [命运方程式-"性格决定命运"之我见](http://www.jiangnanyilin.com/p/414.html)
-
 1. [2008年(戊子年)运气分析](http://www.jiangnanyilin.com/p/407.html)
 
-1. [改变运气的方法：我们应该怎样为自己增运添福？](http://www.jiangnanyilin.com/p/404.html)
+## 改运
 
-1. [2008年本命年趋吉避凶碎言](http://www.jiangnanyilin.com/p/401.html)
-
-1. [江南易林对解灾改运之法术的一点看法](http://www.jiangnanyilin.com/p/398.html)
-
-1. [江山易改,本性可移](http://www.jiangnanyilin.com/p/395.html)
-
-1. [生辰八字算命五行相生相克改运秘法](http://www.jiangnanyilin.com/p/388.html)
-
-1. [改变命运的三要素之本性：本性实难移](http://www.jiangnanyilin.com/p/385.html)
-
-1. [命运的死锁-一个顽固者的人生代价](http://www.jiangnanyilin.com/p/382.html)
-
-1. [立命改运必读书《了凡四训》](http://www.jiangnanyilin.com/p/380.html)
-
-1. [ 沉重的苦痛 – 宋朝的一个刀兵劫的故事](http://www.jiangnanyilin.com/p/378.html)
-
-1. [关于命运的探索和讨论之二-一个隐喻](http://www.jiangnanyilin.com/p/376.html)
-
+### 命运理论
+1. [命运到底是由什么决定的?](http://www.jiangnanyilin.com/p/731.html)
+1. [决定命运的最终力量是什么？](http://www.jiangnanyilin.com/p/716.html)
 1. [关于命运的探索和讨论之一-引子](http://www.jiangnanyilin.com/p/374.html)
+1. [关于命运的探索和讨论之二-一个隐喻](http://www.jiangnanyilin.com/p/376.html)
+1. [改变命运的三要素之本性：本性实难移](http://www.jiangnanyilin.com/p/385.html)
+1. [命运方程式-"性格决定命运"之我见](http://www.jiangnanyilin.com/p/414.html)
+1. [八字算命改运-关于人生命运的水桶比喻](http://www.jiangnanyilin.com/p/485.html)
+1. [江山易改,本性可移](http://www.jiangnanyilin.com/p/395.html)
+1. [命运中的自然选择现象](http://www.jiangnanyilin.com/p/448.html)
 
-1. [简单易行的改运法门之二-布施](http://www.jiangnanyilin.com/p/372.html)
 
+### 改运方法
 1. [一个简单易行的行善改运法门-随喜](http://www.jiangnanyilin.com/p/370.html)
-
-1. [天作孽犹可违-婚灾官灾改命案例两则](http://www.jiangnanyilin.com/p/368.html)
-
+1. [简单易行的改运法门之二-布施](http://www.jiangnanyilin.com/p/372.html)
+1. [改运之道-惜福可以延寿](http://www.jiangnanyilin.com/p/437.html)
+1. [自求多福之法-君子好成人之美](http://www.jiangnanyilin.com/p/461.html)
+1. [生辰八字算命五行相生相克改运秘法](http://www.jiangnanyilin.com/p/388.html)
+1. [如何使用五行相生相克来改运？](http://www.jiangnanyilin.com/p/669.html)
+1. [易地而居的改运方法](http://www.jiangnanyilin.com/p/425.html)
+1. [用主动应劫的方法来度厄解灾](http://www.jiangnanyilin.com/p/452.html)
+1. [自我暗示的力量](http://www.jiangnanyilin.com/p/507.html)
+1. [修心改运的有效方法-自我反省](http://www.jiangnanyilin.com/p/473.html)
+1. [改变运气的方法：我们应该怎样为自己增运添福？](http://www.jiangnanyilin.com/p/404.html)
+1. [运势不好如何转运：逆向止损法扭转衰运](http://www.jiangnanyilin.com/p/421.html)
+1. [如何抓住改变命运的契机？](http://www.jiangnanyilin.com/p/725.html)
+1. [立命改运必读书《了凡四训》](http://www.jiangnanyilin.com/p/380.html)
+1. [孩子吓着了怎么办](http://www.jiangnanyilin.com/p/483.html)
+1. [女子流产堕胎的果报与化解方法](http://www.jiangnanyilin.com/p/467.html)
+1. [日行一善的含义解释](http://www.jiangnanyilin.com/p/458.html)
+1. [葬礼归来身体不适如何解决？](http://www.jiangnanyilin.com/p/722.html)
 1. [清明节祭祖忌讳和不适症的化解](http://www.jiangnanyilin.com/p/136.html)
+
+### 改运案例
+1. [天作孽犹可违-婚灾官灾改命案例两则](http://www.jiangnanyilin.com/p/368.html)
+1. [命运的死锁-一个顽固者的人生代价](http://www.jiangnanyilin.com/p/382.html)
+1. [ 沉重的苦痛 – 宋朝的一个刀兵劫的故事](http://www.jiangnanyilin.com/p/378.html)
+1. [一个自我反省自我完善的绝好案例](http://www.jiangnanyilin.com/p/431.html)
+### 其他
+1. [江南易林对解灾改运之法术的一点看法](http://www.jiangnanyilin.com/p/398.html)
 
 ## 八字命理
 1. [结婚黄道吉日选择时的五忌四宜](http://www.jiangnanyilin.com/p/1083.html)
@@ -481,3 +452,4 @@
 ## 良辰吉日
 1. [不可不知的结婚良辰吉日和结婚习俗](http://www.jiangnanyilin.com/p/610.html)
 1. [婚嫁择日期指南-择日择吉琐谈](http://www.jiangnanyilin.com/p/859.html)
+1. [ 江南易林教你读懂黄道吉日择日](http://www.jiangnanyilin.com/p/464.html)
