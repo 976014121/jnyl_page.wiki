@@ -34,13 +34,17 @@
 
 
 ## 起名改名
+### 基础理论
 1. [给男孩取名字的六种思路](http://www.jiangnanyilin.com/p/535.html)
 1. [周易生辰八字起名字的步骤和理论依据](http://www.jiangnanyilin.com/p/532.html)
-1. [从姓名测试打分看你赚钱的方式](http://www.jiangnanyilin.com/p/529.html)
-1. [周易起名字实例:庸师起名把蛇宝宝的五行补反了](http://www.jiangnanyilin.com/p/518.html)
 1. [用金木水火土相生相克预测姓名吉凶](http://www.jiangnanyilin.com/p/510.html)
 1. [浅论姓名对人命运的影响](http://www.jiangnanyilin.com/p/503.html)
+1. [从姓名测试打分看你赚钱的方式](http://www.jiangnanyilin.com/p/529.html)
+
+### 案例
+1. [周易起名字实例:庸师起名把蛇宝宝的五行补反了](http://www.jiangnanyilin.com/p/518.html)
 1. [生辰八字起名改名案例](http://www.jiangnanyilin.com/p/500.html)
+
 ## 周易八字解读人生命运的奥秘
 1. [真诚的面对命运和探讨命运](http://www.jiangnanyilin.com/p/1124.html)
 1. [命运到底是由什么决定的?](http://www.jiangnanyilin.com/p/1125.html)
