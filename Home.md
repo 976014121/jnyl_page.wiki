@@ -99,7 +99,15 @@
 1. [八字算命改运-关于人生命运的水桶比喻](http://www.jiangnanyilin.com/p/485.html)
 1. [江山易改,本性可移](http://www.jiangnanyilin.com/p/395.html)
 1. [命运中的自然选择现象](http://www.jiangnanyilin.com/p/448.html)
-
+1. [人生福禄守恒定律](http://www.jiangnanyilin.com/p/921.html)
+1. [从生辰八字看命运中的共振现象](http://www.jiangnanyilin.com/p/901.html)
+1. [出生时环境不同命运也有差异](http://www.jiangnanyilin.com/p/892.html)
+1. [ 八字命理-个人命运与集体命运趣谈](http://www.jiangnanyilin.com/p/883.html)
+1. [从八字命理谈家庭成员间的信息同步](http://www.jiangnanyilin.com/p/801.html)
+1. [命运相似且均衡-相同八字的故事两则](http://www.jiangnanyilin.com/p/807.html)
+1. [一个老人和10000双鞋的故事](http://www.jiangnanyilin.com/p/256.html)
+1. [命理亦如禅-两个指头的智慧](http://www.jiangnanyilin.com/p/254.html)
+1. [命运的考验-人生六十是一劫](http://www.jiangnanyilin.com/p/795.html)
 
 ### 改运方法
 1. [一个简单易行的行善改运法门-随喜](http://www.jiangnanyilin.com/p/370.html)
@@ -191,16 +199,6 @@
 1. [江南易林谈什么叫做天赋](http://www.jiangnanyilin.com/p/924.html)
 1. [江南易林从命理角度谈如何发掘孩子的天赋](http://www.jiangnanyilin.com/p/147.html)
 
-### 命运理论
-1. [人生福禄守恒定律](http://www.jiangnanyilin.com/p/921.html)
-1. [从生辰八字看命运中的共振现象](http://www.jiangnanyilin.com/p/901.html)
-1. [出生时环境不同命运也有差异](http://www.jiangnanyilin.com/p/892.html)
-1. [ 八字命理-个人命运与集体命运趣谈](http://www.jiangnanyilin.com/p/883.html)
-1. [从八字命理谈家庭成员间的信息同步](http://www.jiangnanyilin.com/p/801.html)
-1. [命运相似且均衡-相同八字的故事两则](http://www.jiangnanyilin.com/p/807.html)
-1. [一个老人和10000双鞋的故事](http://www.jiangnanyilin.com/p/256.html)
-1. [命理亦如禅-两个指头的智慧](http://www.jiangnanyilin.com/p/254.html)
-1. [命运的考验-人生六十是一劫](http://www.jiangnanyilin.com/p/795.html)
 
 ## 奇闻异事
 
