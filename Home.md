@@ -67,7 +67,6 @@
 1. [八字命理财谈-财来财去忧人心](http://www.jiangnanyilin.com/p/865.html)
 1. [周易八字算命-破财是否真能消灾？](http://www.jiangnanyilin.com/p/871.html)
 1. [从八字看职场和官场中的小人](http://www.jiangnanyilin.com/p/889.html)
-1. [贵人种类及招贵人之法](http://www.jiangnanyilin.com/p/940.html)
 1. [财运之财多身弱吉凶实例讲解](http://www.jiangnanyilin.com/p/933.html)
 1. [生辰八字算命看朋友对钱财的影响](http://www.jiangnanyilin.com/p/874.html)
 1. [八字命理看财官-形影不离的两搭档](http://www.jiangnanyilin.com/p/886.html)
@@ -83,9 +82,9 @@
 1. [八字预测实例-交友不慎招来官符](http://www.jiangnanyilin.com/p/877.html)
 1. [职场中常遭遇小人上司的命例](http://www.jiangnanyilin.com/p/906.html)
 
-### 改运
+### 改运方法
 1. [江南易林告诉你如何防漏财和增旺财运](http://www.jiangnanyilin.com/p/164.html)
-
+1. [贵人种类及招贵人之法](http://www.jiangnanyilin.com/p/940.html)
 
 ## 改运
 
