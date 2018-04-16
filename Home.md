@@ -110,35 +110,43 @@
 1. [命运的考验-人生六十是一劫](http://www.jiangnanyilin.com/p/795.html)
 
 ### 改运方法
+**修心改运**
+
 1. [一个简单易行的行善改运法门-随喜](http://www.jiangnanyilin.com/p/370.html)
 1. [简单易行的改运法门之二-布施](http://www.jiangnanyilin.com/p/372.html)
 1. [改运之道-惜福可以延寿](http://www.jiangnanyilin.com/p/437.html)
 1. [自求多福之法-君子好成人之美](http://www.jiangnanyilin.com/p/461.html)
-1. [生辰八字算命五行相生相克改运秘法](http://www.jiangnanyilin.com/p/388.html)
-1. [如何使用五行相生相克来改运？](http://www.jiangnanyilin.com/p/669.html)
-1. [易地而居的改运方法](http://www.jiangnanyilin.com/p/425.html)
-1. [用主动应劫的方法来度厄解灾](http://www.jiangnanyilin.com/p/452.html)
 1. [自我暗示的力量](http://www.jiangnanyilin.com/p/507.html)
 1. [修心改运的有效方法-自我反省](http://www.jiangnanyilin.com/p/473.html)
 1. [改变运气的方法：我们应该怎样为自己增运添福？](http://www.jiangnanyilin.com/p/404.html)
 1. [运势不好如何转运：逆向止损法扭转衰运](http://www.jiangnanyilin.com/p/421.html)
-1. [如何抓住改变命运的契机？](http://www.jiangnanyilin.com/p/725.html)
 1. [立命改运必读书《了凡四训》](http://www.jiangnanyilin.com/p/380.html)
+1. [日行一善的含义解释](http://www.jiangnanyilin.com/p/458.html)
 1. [从一杆进洞保险谈乐极生悲](http://www.jiangnanyilin.com/p/895.html)
+
+**八字五行改运**
+1. [生辰八字算命五行相生相克改运秘法](http://www.jiangnanyilin.com/p/388.html)
+1. [如何使用五行相生相克来改运？](http://www.jiangnanyilin.com/p/669.html)
+1. [易地而居的改运方法](http://www.jiangnanyilin.com/p/425.html)
+1. [用主动应劫的方法来度厄解灾](http://www.jiangnanyilin.com/p/452.html)
+1. [属蛇的夫妻生猪宝宝如何解冲?](http://www.jiangnanyilin.com/p/779.html)
+1. [如何抓住改变命运的契机？](http://www.jiangnanyilin.com/p/725.html)
+
+
+**其他改运法**
+
 1. [孩子吓着了怎么办](http://www.jiangnanyilin.com/p/483.html)
 1. [女子流产堕胎的果报与化解方法](http://www.jiangnanyilin.com/p/467.html)
-1. [日行一善的含义解释](http://www.jiangnanyilin.com/p/458.html)
 1. [葬礼归来身体不适如何解决？](http://www.jiangnanyilin.com/p/722.html)
 1. [清明节祭祖忌讳和不适症的化解](http://www.jiangnanyilin.com/p/136.html)
-1. [属蛇的夫妻生猪宝宝如何解冲?](http://www.jiangnanyilin.com/p/779.html)
+1. [江南易林对解灾改运之法术的一点看法](http://www.jiangnanyilin.com/p/398.html)
 
 ### 改运案例
 1. [天作孽犹可违-婚灾官灾改命案例两则](http://www.jiangnanyilin.com/p/368.html)
 1. [命运的死锁-一个顽固者的人生代价](http://www.jiangnanyilin.com/p/382.html)
 1. [ 沉重的苦痛 – 宋朝的一个刀兵劫的故事](http://www.jiangnanyilin.com/p/378.html)
 1. [一个自我反省自我完善的绝好案例](http://www.jiangnanyilin.com/p/431.html)
-### 其他
-1. [江南易林对解灾改运之法术的一点看法](http://www.jiangnanyilin.com/p/398.html)
+
 
 ## 2018运势分析
 1. [财运：2018年这些人适合买房，错过了可别后悔!](http://www.jiangnanyilin.com/p/1116.html)
