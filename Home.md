@@ -16,6 +16,10 @@
 1. [一个克妻严重的大龄剩男的婚姻分析](http://www.jiangnanyilin.com/p/971.html)
 1. [一个感情纠结为情所困的女八字](http://www.jiangnanyilin.com/p/974.html)
 1. [生辰八字合婚案例分析之为何恋爱总遭抢夺](http://www.jiangnanyilin.com/p/589.html)
+1. [突如其来的打斗-一个犯官符的女命](http://www.jiangnanyilin.com/p/862.html)
+1. [两次三番离婚的女命八字解析](http://www.jiangnanyilin.com/p/1101.html)
+1. [一个克妻严重容易离婚的男八字](http://www.jiangnanyilin.com/p/965.html)
+1. [容易得妇科病的典型女命例分析](http://www.jiangnanyilin.com/p/977.html)
 
 ### 概念理论
 1. [什么是克夫？](http://www.jiangnanyilin.com/p/567.html)
@@ -145,7 +149,6 @@
 
 ## 八字命理
 1. [命运探秘：两种人容易暴富发横财，其中可能有你](http://www.jiangnanyilin.com/p/1123.html)
-1. [两次三番离婚的女命八字解析](http://www.jiangnanyilin.com/p/1101.html)
 1. [周易五行生克的奥秘，你知道多少？](http://www.jiangnanyilin.com/p/1093.html)
 1. [属蛇的夫妻生猪宝宝如何解冲?](http://www.jiangnanyilin.com/p/779.html)
 1. [江南易林浅谈周易与科学的区别](http://www.jiangnanyilin.com/p/789.html)
@@ -166,8 +169,6 @@
 1. [算命者自己怎么没发大财](http://www.jiangnanyilin.com/p/854.html)
 1. [八字算命格局实例-曲直格女命](http://www.jiangnanyilin.com/p/857.html)
 1. [生辰八字算命在人力资源中挑选人才的应用](http://www.jiangnanyilin.com/p/956.html)
-1. [一个克妻严重容易离婚的男八字](http://www.jiangnanyilin.com/p/965.html)
-1. [容易得妇科病的典型女命例分析](http://www.jiangnanyilin.com/p/977.html)
 1. [人脑算命与电脑程序算命谁更准确](http://www.jiangnanyilin.com/p/980.html)
 1. [什么人适合学习周易八字命理？](http://www.jiangnanyilin.com/p/737.html)
 1. [男女双方生辰八字不合怎么办?](http://www.jiangnanyilin.com/p/728.html)
@@ -188,41 +189,21 @@
 1. [江南易林详解妈宝男及命理原因](http://www.jiangnanyilin.com/p/243.html)
 1. [江南易林批生肖起名与生肖算命之谬误](http://www.jiangnanyilin.com/p/227.html)
 1. [江南易林告诉你如何防漏财和增旺财运](http://www.jiangnanyilin.com/p/164.html)
-
 1. [江南易林从命理角度谈如何发掘孩子的天赋](http://www.jiangnanyilin.com/p/147.html)
-
-1. [起名改名](http://www.jiangnanyilin.com/p/1094.html)
-
-1. [突如其来的打斗-一个犯官符的女命](http://www.jiangnanyilin.com/p/862.html)
-
 1. [八字预测实例-交友不慎招来官符](http://www.jiangnanyilin.com/p/877.html)
-
 1. [佛门中的一些算命占卜方法](http://www.jiangnanyilin.com/p/880.html)
-
 1. [ 八字命理-个人命运与集体命运趣谈](http://www.jiangnanyilin.com/p/883.html)
-
 1. [出生时环境不同命运也有差异](http://www.jiangnanyilin.com/p/892.html)
-
 1. [从一杆进洞保险谈乐极生悲](http://www.jiangnanyilin.com/p/895.html)
-
 1. [从生辰八字看命运中的共振现象](http://www.jiangnanyilin.com/p/901.html)
-
 1. [职场中常遭遇小人上司的命例](http://www.jiangnanyilin.com/p/906.html)
-
 1. [生辰八字算命中的真太阳时调整](http://www.jiangnanyilin.com/p/909.html)
-
 1. [五行缺金缺木缺水缺火缺土的吉凶](http://www.jiangnanyilin.com/p/918.html)
-
 1. [人生福禄守恒定律](http://www.jiangnanyilin.com/p/921.html)
-
 1. [江南易林谈什么叫做天赋](http://www.jiangnanyilin.com/p/924.html)
-
 1. [江南易林教如何你查出生地经度](http://www.jiangnanyilin.com/p/927.html)
-
 1. [轻松查看你五行属什么缺什么](http://www.jiangnanyilin.com/p/930.html)
-
 1. [2010年黄帝内经应用之五运六气详细预测分析](http://www.jiangnanyilin.com/p/936.html)
-
 1. [什么样八字之人容易撒谎](http://www.jiangnanyilin.com/p/949.html)
 
 ## 奇闻异事
