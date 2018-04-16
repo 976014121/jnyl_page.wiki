@@ -185,6 +185,7 @@
 1. [打喷嚏眼皮跳代表什么含义?](http://www.jiangnanyilin.com/p/675.html)
 
 ### 周易八字五行基础
+1. [八字命理 命理误区释疑-立春节气及子时](http://www.jiangnanyilin.com/p/607.html)
 1. [生辰八字算命中的真太阳时调整](http://www.jiangnanyilin.com/p/909.html)
 1. [江南易林教如何你查出生地经度](http://www.jiangnanyilin.com/p/927.html)
 1. [轻松查看你五行属什么缺什么](http://www.jiangnanyilin.com/p/930.html)
@@ -201,7 +202,7 @@
 1. [浅介中国上古三大奇书](http://www.jiangnanyilin.com/p/291.html)
 1. [丙午丁未红羊劫-天道循环的劫数](http://www.jiangnanyilin.com/p/792.html)
 1. [八字人口普查-江南易林关于八字研究的疯狂创想](http://www.jiangnanyilin.com/p/798.html)
-1. [2010年黄帝内经应用之五运六气详细预测分析](http://www.jiangnanyilin.com/p/936.html)
+
 
 ### 育儿
 1. [江南易林谈什么叫做天赋](http://www.jiangnanyilin.com/p/924.html)
@@ -328,7 +329,11 @@
 
 ## 节气
 1. [2018年狗年什么时候立春？](http://www.jiangnanyilin.com/p/1102.html)
-1. [八字命理 命理误区释疑-立春节气及子时](http://www.jiangnanyilin.com/p/607.html)
+1. [又是一年清明时，甲乙日干须留意](http://www.jiangnanyilin.com/p/820.html)
+1. [江南易林告诉你2013年清明节祭祖注意事项(含运势提醒)](http://www.jiangnanyilin.com/p/494.html)
+1. [闲话冬至:新年祈福从冬至开始](http://www.jiangnanyilin.com/p/455.html)
+1. [2008年(戊子年)运气分析](http://www.jiangnanyilin.com/p/407.html)
+1. [2010年黄帝内经应用之五运六气详细预测分析](http://www.jiangnanyilin.com/p/936.html)
 
 ### 每月结婚吉日
 1. [2018年3月适合结婚的良辰吉日一览表](http://www.jiangnanyilin.com/p/1126.html)
@@ -353,8 +358,3 @@
 1. [如何养生祛病-《因是子静坐法》](http://www.jiangnanyilin.com/p/410.html)
 1. [江南易林推荐简单有效的站桩养生法](http://www.jiangnanyilin.com/p/96.html)
 
-## 清明节
-1. [又是一年清明时，甲乙日干须留意](http://www.jiangnanyilin.com/p/820.html)
-1. [江南易林告诉你2013年清明节祭祖注意事项(含运势提醒)](http://www.jiangnanyilin.com/p/494.html)
-1. [闲话冬至:新年祈福从冬至开始](http://www.jiangnanyilin.com/p/455.html)
-1. [2008年(戊子年)运气分析](http://www.jiangnanyilin.com/p/407.html)
