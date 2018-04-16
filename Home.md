@@ -87,19 +87,6 @@
 1. [江南易林告诉你如何防漏财和增旺财运](http://www.jiangnanyilin.com/p/164.html)
 
 
-## 养生健身
-
-1. [《甩手健身法》-经验交流与反馈](http://www.jiangnanyilin.com/p/470.html)
-1. [拍手健身治百病的养生方法](http://www.jiangnanyilin.com/p/434.html)
-1. [如何养生祛病-《因是子静坐法》](http://www.jiangnanyilin.com/p/410.html)
-1. [江南易林推荐简单有效的站桩养生法](http://www.jiangnanyilin.com/p/96.html)
-
-## 清明节
-1. [又是一年清明时，甲乙日干须留意](http://www.jiangnanyilin.com/p/820.html)
-1. [江南易林告诉你2013年清明节祭祖注意事项(含运势提醒)](http://www.jiangnanyilin.com/p/494.html)
-1. [闲话冬至:新年祈福从冬至开始](http://www.jiangnanyilin.com/p/455.html)
-1. [2008年(戊子年)运气分析](http://www.jiangnanyilin.com/p/407.html)
-
 ## 改运
 
 ### 命运理论
@@ -351,3 +338,17 @@
 
 1. [看面相算命之三维观人术入门概要](http://www.jiangnanyilin.com/p/585.html)
 1. [面相算命之如何通过眼睛识别谎言](http://www.jiangnanyilin.com/p/582.html)
+
+
+## 养生健身
+
+1. [《甩手健身法》-经验交流与反馈](http://www.jiangnanyilin.com/p/470.html)
+1. [拍手健身治百病的养生方法](http://www.jiangnanyilin.com/p/434.html)
+1. [如何养生祛病-《因是子静坐法》](http://www.jiangnanyilin.com/p/410.html)
+1. [江南易林推荐简单有效的站桩养生法](http://www.jiangnanyilin.com/p/96.html)
+
+## 清明节
+1. [又是一年清明时，甲乙日干须留意](http://www.jiangnanyilin.com/p/820.html)
+1. [江南易林告诉你2013年清明节祭祖注意事项(含运势提醒)](http://www.jiangnanyilin.com/p/494.html)
+1. [闲话冬至:新年祈福从冬至开始](http://www.jiangnanyilin.com/p/455.html)
+1. [2008年(戊子年)运气分析](http://www.jiangnanyilin.com/p/407.html)
