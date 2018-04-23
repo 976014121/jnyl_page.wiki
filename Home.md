@@ -319,6 +319,12 @@
 1. [命运到底是由什么决定的?](http://www.jiangnanyilin.com/p/1125.html)
 1. [为什么有时候好人没好报?](http://www.jiangnanyilin.com/p/1128.html)
 1. [江南易林水桶理论话命运](http://www.jiangnanyilin.com/p/1130.html)
+1. [改变不良个性习惯的两个方法](http://www.jiangnanyilin.com/p/1133.html)
+1. [倒霉的人为什么会倒霉？](http://www.jiangnanyilin.com/p/1134.html)
+1. [如何抓住生活中改变命运的契机](http://www.jiangnanyilin.com/p/1136.html)
+
+## 周易八字解读人生命运的奥秘
+1. [你的婚姻不幸，因为你不懂周易《家人卦》](http://www.jiangnanyilin.com/p/1137.htmll)
 
 ## 良辰吉日
 ### 良辰吉日理论
